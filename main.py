@@ -185,6 +185,7 @@ def page(title, content):
     return render_template_string("""
     <!doctype html>
     <html lang="fa">
+    <meta name="google-site-verification" content="BOgvQmtuiPooT_7XrOWuXlBSn56kcLrv4I06TwpnYJU" />
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
